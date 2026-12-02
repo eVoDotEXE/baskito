@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Logo provisoire de Baskito : lapin à txapela rouge -->
+  <rect width="512" height="512" rx="112" fill="#1f9d63"/>
+  <g transform="rotate(-14 196 190)">
+    <ellipse cx="196" cy="190" rx="46" ry="118" fill="#ffffff"/>
+    <ellipse cx="196" cy="196" rx="22" ry="84" fill="#ffc2cf"/>
+  </g>
+  <g transform="rotate(14 316 190)">
+    <ellipse cx="316" cy="190" rx="46" ry="118" fill="#ffffff"/>
+    <ellipse cx="316" cy="196" rx="22" ry="84" fill="#ffc2cf"/>
+  </g>
+  <ellipse cx="256" cy="340" rx="142" ry="122" fill="#ffffff"/>
+  <ellipse cx="256" cy="236" rx="112" ry="30" fill="#d52b1e"/>
+  <circle cx="256" cy="204" r="10" fill="#d52b1e"/>
+  <circle cx="204" cy="326" r="17" fill="#1d2433"/>
+  <circle cx="308" cy="326" r="17" fill="#1d2433"/>
+  <circle cx="210" cy="320" r="6" fill="#ffffff"/>
+  <circle cx="314" cy="320" r="6" fill="#ffffff"/>
+  <circle cx="176" cy="366" r="18" fill="#ff9fb3" opacity="0.55"/>
+  <circle cx="336" cy="366" r="18" fill="#ff9fb3" opacity="0.55"/>
+  <path d="M243 360 h26 l-13 13 z" fill="#ff7a93"/>
+  <path d="M256 373 q-12 16 -26 8 M256 373 q12 16 26 8" fill="none" stroke="#1d2433" stroke-width="5" stroke-linecap="round"/>
+</svg>
